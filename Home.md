@@ -7,6 +7,8 @@ Features -
 2. Endpoints for complete functionality - making a team and trading players
 3. Super Admin Actions
 
+Tech - 
+express.js, mongo, chai
 
 
 
